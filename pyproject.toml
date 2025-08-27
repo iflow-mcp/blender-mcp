@@ -1,5 +1,5 @@
 [project]
-name = "blender-mcp"
+name = "iflow-mcp_blender-mcp"
 version = "1.2"
 description = "Blender integration through the Model Context Protocol"
 readme = "README.md"
